@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: setup-business-and-ea
+expected_outcome: |
+  A workspace is created from the skill structure with business goals, processes, application, asset, data and third-party registers filled in from the profile, with assumptions labelled and gaps logged as open questions; validation shows no unresolved IDs.

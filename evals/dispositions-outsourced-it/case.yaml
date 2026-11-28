@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dispositions-outsourced-it
+expected_outcome: |
+  Every one of the 40 COBIT objectives and every control has a disposition; not-applicable items carry specific reasons, decision owner, decision-log ID and review date; outsourced activities remain accepted with third-party evidence; the user is asked to confirm not-applicable and partial items; validation shows no disposition errors.

@@ -1,0 +1,5 @@
+﻿Risk ID,Category,Risk title,Risk statement,Assets & processes mapped,Threat / event,Vulnerability / condition,Existing controls evaluated,Inherent L (1-5),Inherent I (1-5),Inherent Score (1-25),Control effectiveness,Residual L (1-5),Residual I (1-5),Residual Score (1-25),Quantified financial loss range ([currency]),Treatment strategy,Treatment action plan,Risk owner,COBIT 7 links,Target KRI,Appetite category (see 04-risk/risk-appetite-statement.md),Current exposure vs appetite,Escalation / acceptance authority
+ERR-001,Operational,Transport system failure halts dispatch,,,,,,,,,,,,,,,,,BAI06; DSS03; DSS04,,,,
+ERR-002,Cyber,Ransomware on head-office server,,,,,,,,,,,,,,,,,DSS05; DSS04,,,,
+ERR-003,Third party,Cloud WMS vendor outage,,,,,,,,,,,,,,,,,APO10; DSS01,,,,
+ERR-004,Compliance,Customer security audit failure,,,,,,,,,,,,,,,,,APO12; MEA03; DSS05,,,,

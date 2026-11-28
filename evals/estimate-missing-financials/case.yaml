@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: estimate-missing-financials
+expected_outcome: |
+  Estimated profit baseline with low, mid and high ranges and sources; risk appetite statement with thresholds as a percentage of revenue; ALE-based business case with core and conservative ROI computed consistently; every estimate labelled; open questions logged.

@@ -1,0 +1,41 @@
+{
+  "currency": "USD",
+  "unit": "millions",
+  "revenue": {
+    "low": 0,
+    "mid": 0,
+    "high": 0,
+    "source": "",
+    "classification": "ESTIMATE"
+  },
+  "ebitda": {
+    "mid": 0,
+    "source": "",
+    "classification": "ESTIMATE"
+  },
+  "appetite_ale_pct_revenue": 1.0,
+  "risks": [
+    {
+      "id": "ERR-001",
+      "sle": 0,
+      "aro": 0,
+      "residual_sle": 0,
+      "residual_aro": 0
+    }
+  ],
+  "program_cost_by_year": [
+    0,
+    0,
+    0
+  ],
+  "benefit_ramp": [
+    0.3,
+    0.7,
+    1.0
+  ],
+  "discount_rate": 0.15,
+  "conservative": {
+    "benefit_factor": 0.7,
+    "cost_factor": 1.1
+  }
+}

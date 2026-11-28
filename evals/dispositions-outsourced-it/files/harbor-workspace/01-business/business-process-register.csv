@@ -1,0 +1,6 @@
+﻿BPR ID,Business process,Department,Systems / data dependencies,Criticality,Maximum tolerable disruption (MTPD),Process owner,Financial impact of outage,Linked goals,Linked COBIT 7 objectives,Status
+BPR-001,Inbound receiving,,,,,,,,,
+BPR-002,Warehouse picking and dispatch,,,,,,,,,
+BPR-003,Last-mile delivery,,,,,,,,,
+BPR-004,Customer billing,,,,,,,,,
+BPR-005,Cold-chain monitoring,,,,,,,,,

@@ -1,0 +1,35 @@
+{
+  "company": "Harbor Freight Logistics",
+  "created": "2026-11-28",
+  "current_phase": "0 Intake",
+  "phases": {
+    "0 Intake": "not started",
+    "1 Business": "not started",
+    "2 Enterprise architecture": "not started",
+    "3 Finance and appetite": "not started",
+    "4 Risk": "not started",
+    "5 COBIT 7 tailoring and dispositions": "not started",
+    "6 Maturity": "not started",
+    "7 Gaps and roadmap": "not started",
+    "8 Policies, procedures, metrics": "not started",
+    "9 Report and package": "not started"
+  },
+  "last_validation": {
+    "errors": 48,
+    "warnings": 6,
+    "dispositions": 0,
+    "items_requiring_disposition": 48,
+    "phase_gates": {
+      "1": "ready",
+      "2": "incomplete: AST>=3 (have 0), DATA>=3 (have 0)",
+      "3": "incomplete: FIN>=3 (have 0)",
+      "4": "incomplete: BIA>=1 (have 0), ERR>=5 (have 4)",
+      "5": "ready",
+      "6": "ready",
+      "7": "incomplete: FND>=3 (have 0), INIT>=3 (have 0), GAP>=3 (have 0)",
+      "8": "incomplete: POL>=3 (have 0), PROC>=3 (have 0), KPI>=3 (have 0), KRI>=3 (have 0), KCI>=3 (have 0)",
+      "9": "incomplete: TR>=3 (have 0)"
+    },
+    "when": "2026-11-28T23:46:57"
+  }
+}

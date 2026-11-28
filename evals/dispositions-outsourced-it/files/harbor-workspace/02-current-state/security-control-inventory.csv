@@ -1,0 +1,9 @@
+﻿CTL ID,Control area,Company control / practice,Reported state,Evidence required,Design assessment,Operating effectiveness,Owner,COBIT links,Linked risks,Status,Notes
+CTL-001,Backup,"Weekly NAS backup with cloud copy, never restore-tested",,,,,,,,,
+CTL-002,Access control,Microsoft 365 MFA for staff; shared accounts on transport system,,,,,,,,,
+CTL-003,Patch management,Ad hoc patching of head-office server,,,,,,,,,
+CTL-004,Vendor management,Contracts with WMS and IoT vendors; no security reviews,,,,,,,,,
+CTL-005,Incident response,Outsourced helpdesk logs incidents; no response plan,,,,,,,,,
+CTL-006,Change management,Informal changes to transport system,,,,,,,,,
+CTL-007,Software development lifecycle,Single developer maintains transport system,,,,,,,,,
+CTL-008,Physical security,Warehouse access badges and CCTV,,,,,,,,,

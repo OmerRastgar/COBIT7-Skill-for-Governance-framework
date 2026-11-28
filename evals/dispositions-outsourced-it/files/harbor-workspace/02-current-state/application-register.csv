@@ -1,0 +1,7 @@
+﻿APP ID,Application / service,Business purpose,Hosting / technology,Data handled,Users / integrations,Business owner,Technical owner,Availability criticality,Security / control notes,COBIT links,Evidence ref,Status
+APP-001,Cloud WMS (SaaS),,,,,,,,,,,
+APP-002,Dynamics 365 ERP,,,,,,,,,,,
+APP-003,In-house transport management system,,,,,,,,,,,
+APP-004,IoT temperature portal (vendor cloud),,,,,,,,,,,
+APP-005,Microsoft 365,,,,,,,,,,,
+APP-006,Customer portal,,,,,,,,,,,

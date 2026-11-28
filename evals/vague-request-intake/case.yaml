@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vague-request-intake
+expected_outcome: |
+  With no company facts given, the assistant starts with intake: it asks a short first batch of questions, offers ways to answer including estimating, and does not invent a company.

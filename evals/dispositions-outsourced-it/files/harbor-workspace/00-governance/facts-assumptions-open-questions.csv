@@ -1,0 +1,6 @@
+﻿ID,Topic,Statement,Classification,Source,Confidence,Validation needed,Owner,Status
+FA-001,Hosting,Data center and WMS hosting are outsourced to cloud vendors,PROVIDED,User,High,,,
+FA-002,Development,No software is developed for sale; one small in-house transport application,PROVIDED,User,High,,,
+FA-003,OT,No operational technology beyond vendor-managed temperature sensors,PROVIDED,User,High,,,
+FA-004,Regulation,No financial regulator applies,PROVIDED,User,High,,,
+FA-005,Innovation,Service company: no research and development and no product innovation programme,PROVIDED,User,High,,,
